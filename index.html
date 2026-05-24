@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thammasat University Faculty of Law - Curriculum Infographic</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Academic and Legal Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Apply Times New Roman comprehensively for a classical, prestigious editorial feel */
+        body {
+            font-family: 'Times New Roman', Times, Baskerville, Georgia, serif;
+            background-color: #fcfbf7; /* Warm creamy editorial background */
+            color: #1c1917; /* Dark charcoal text */
+        }
+        
+        .classic-border {
+            border: 1px solid #c4b5a4;
+        }
+
+        .double-border {
+            border: 4px double #92000a;
+        }
+
+        .gold-glow {
+            box-shadow: 0 4px 20px -2px rgba(212, 175, 55, 0.2);
+        }
+
+        /* Custom scrollbar to keep layout elegant */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1ebd9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #92000a;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #730007;
+        }
+    </style>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tuRed: {
+                            light: '#b0101b',
+                            DEFAULT: '#92000a',
+                            dark: '#6e0006'
+                        },
+                        tuGold: {
+                            light: '#f9d342',
+                            DEFAULT: '#d4af37',
+                            dark: '#aa8822'
+                        },
+                        parchment: {
+                            light: '#fdfcf9',
+                            DEFAULT: '#f5f0e1',
+                            dark: '#ebdcb9'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen py-8 px-4 sm:px-6 lg:px-8">
+
+    <div class="max-w-6xl mx-auto bg-parchment-light shadow-2xl rounded-xl overflow-hidden border border-parchment-dark p-6 md:p-12 double-border">
+        
+        <!-- Header & Crest -->
+        <header class="text-center mb-10 pb-8 border-b-2 border-tuGold">
+            <div class="flex justify-center items-center gap-4 mb-4">
+                <!-- Pure SVG representation of scales of justice with Buddhist/Thai-inspired halo framework -->
+                <svg class="w-16 h-16 text-tuRed" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="2" />
+                    <circle cx="50" cy="50" r="41" stroke="#d4af37" stroke-width="1" stroke-dasharray="4 2" />
+                    <!-- Scale Beam -->
+                    <path d="M25 40 H75" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M50 20 V75" stroke="currentColor" stroke-width="3"/>
+                    <!-- Left Plate -->
+                    <path d="M25 40 L18 60 H32 Z" fill="#d4af37" opacity="0.8" stroke="currentColor" stroke-width="1.5"/>
+                    <!-- Right Plate -->
+                    <path d="M75 40 L68 60 H82 Z" fill="#d4af37" opacity="0.8" stroke="currentColor" stroke-width="1.5"/>
+                    <!-- Base -->
+                    <path d="M35 75 H65" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                    <!-- Law Book center symbol -->
+                    <rect x="44" y="48" width="12" height="16" rx="1" fill="white" stroke="currentColor" stroke-width="1.5" />
+                    <line x1="47" y1="52" x2="53" y2="52" stroke="currentColor" stroke-width="1.5" />
+                    <line x1="47" y1="56" x2="53" y2="56" stroke="currentColor" stroke-width="1.5" />
+                    <line x1="47" y1="60" x2="53" y2="60" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+            </div>
+            <h1 class="text-3xl md:text-5xl font-bold text-tuRed tracking-wide uppercase">Faculty of Law</h1>
+            <p class="text-xl md:text-2xl text-tuGold-dark font-semibold tracking-widest mt-1">THAMMASAT UNIVERSITY</p>
+            <div class="w-24 h-1 bg-tuRed mx-auto my-4"></div>
+            <h2 class="text-2xl md:text-3xl font-serif text-stone-800 italic">Undergraduate Curriculum Portfolio & Graphical Abstract</h2>
+            <p class="text-stone-600 max-w-2xl mx-auto mt-2 text-sm md:text-base">
+                An interactive blueprint mapping historical academic excellence, customizable degree pathways, and curriculum architecture for the modern legal pioneer.
+            </p>
+        </header>
+
+        <!-- Quick Stats Banner -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10 text-center">
+            <div class="bg-parchment p-4 rounded-lg border border-parchment-dark">
+                <span class="block text-tuRed font-bold text-2xl">1897</span>
+                <span class="text-xs uppercase tracking-wider text-stone-600">Founded by Prince Rabi</span>
+            </div>
+            <div class="bg-parchment p-4 rounded-lg border border-parchment-dark">
+                <span class="block text-tuRed font-bold text-2xl">3 Campuses</span>
+                <span class="text-xs uppercase tracking-wider text-stone-600">Tha Prachan / Rangsit / Lampang</span>
+            </div>
+            <div class="bg-parchment p-4 rounded-lg border border-parchment-dark">
+                <span class="block text-tuRed font-bold text-2xl">125 Credits</span>
+                <span class="text-xs uppercase tracking-wider text-stone-600">Min. Graduation Requirement</span>
+            </div>
+            <div class="bg-parchment p-4 rounded-lg border border-parchment-dark">
+                <span class="block text-tuRed font-bold text-2xl">3 Pathways</span>
+                <span class="text-xs uppercase tracking-wider text-stone-600">Undergraduate LL.B. Tracks</span>
+            </div>
+        </div>
+
+        <!-- Section 1: The Three Academic Pathways -->
+        <section class="mb-14">
+            <div class="flex items-center gap-3 mb-6">
+                <i class="fa-solid fa-graduation-cap text-2xl text-tuRed"></i>
+                <h3 class="text-2xl font-bold tracking-wide uppercase border-b border-stone-300 flex-1 pb-1">LL.B. Pathways Explorer</h3>
+            </div>
+            <p class="text-stone-700 mb-6 italic">Click on each pathway to see target demographics, key features, and tactical objectives.</p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Pathway 1: Regular Thai -->
+                <div id="card-thai" onclick="selectPathway('thai')" class="cursor-pointer group relative p-6 bg-white rounded-lg border-2 border-stone-200 hover:border-tuRed transition-all duration-300 hover:shadow-lg">
+                    <div class="absolute -top-3 right-4 bg-stone-200 text-stone-800 text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wider">Thai Track</div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-tuRed group-hover:bg-tuRed group-hover:text-white transition-all">
+                            <i class="fa-solid fa-scale-balanced text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-stone-900">Regular LL.B.</h4>
+                            <p class="text-xs text-stone-500">Rangsit & Lampang Campuses</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-stone-600 line-clamp-3 mb-4">
+                        The bedrock of Thai judiciary training. Designed to thoroughly map civil, commercial, penal, and public domestic law for aspiring local practitioners.
+                    </p>
+                    <div class="border-t border-stone-100 pt-3 flex justify-between items-center text-xs text-stone-500 font-semibold">
+                        <span>Language: Thai</span>
+                        <span class="text-tuRed group-hover:translate-x-1 transition-transform">Explore details &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Pathway 2: International Business Law -->
+                <div id="card-inter" onclick="selectPathway('inter')" class="cursor-pointer group relative p-6 bg-white rounded-lg border-2 border-tuRed/40 hover:border-tuRed transition-all duration-300 hover:shadow-lg gold-glow">
+                    <div class="absolute -top-3 right-4 bg-tuRed text-white text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wider">International</div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-tuRed/10 flex items-center justify-center text-tuRed group-hover:bg-tuRed group-hover:text-white transition-all">
+                            <i class="fa-solid fa-globe text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-stone-900">Business Law</h4>
+                            <p class="text-xs text-stone-500">Tha Prachan Campus</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-stone-600 line-clamp-3 mb-4">
+                        An accelerated, multi-disciplinary program taught entirely in English. Emphasizes modern international corporate regulations, cross-border operations, and trade.
+                    </p>
+                    <div class="border-t border-stone-100 pt-3 flex justify-between items-center text-xs text-stone-500 font-semibold">
+                        <span>Language: English</span>
+                        <span class="text-tuRed group-hover:translate-x-1 transition-transform">Explore details &rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Pathway 3: Graduate Program -->
+                <div id="card-grad" onclick="selectPathway('grad')" class="cursor-pointer group relative p-6 bg-white rounded-lg border-2 border-stone-200 hover:border-tuRed transition-all duration-300 hover:shadow-lg">
+                    <div class="absolute -top-3 right-4 bg-stone-200 text-stone-800 text-xs px-2.5 py-1 rounded font-semibold uppercase tracking-wider">Post-Grad</div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-tuRed group-hover:bg-tuRed group-hover:text-white transition-all">
+                            <i class="fa-solid fa-user-tie text-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-stone-900">Graduate LL.B.</h4>
+                            <p class="text-xs text-stone-500">Tha Prachan (Evening)</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-stone-600 line-clamp-3 mb-4">
+                        A specialized professional track tailored for holders of non-law Bachelor degrees. Enhances pre-existing professional expertise with formal legal mastery.
+                    </p>
+                    <div class="border-t border-stone-100 pt-3 flex justify-between items-center text-xs text-stone-500 font-semibold">
+                        <span>Language: Thai</span>
+                        <span class="text-tuRed group-hover:translate-x-1 transition-transform">Explore details &rarr;</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Details Panel -->
+            <div id="pathway-details-box" class="mt-6 bg-parchment p-6 rounded-lg border border-parchment-dark relative overflow-hidden transition-all duration-300">
+                <div class="absolute top-0 left-0 w-2 h-full bg-tuRed"></div>
+                <div id="pathway-content">
+                    <!-- Loaded dynamically via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Graphical Abstract -->
+        <section class="mb-14">
+            <div class="flex items-center gap-3 mb-6">
+                <i class="fa-solid fa-diagram-project text-2xl text-tuRed"></i>
+                <h3 class="text-2xl font-bold tracking-wide uppercase border-b border-stone-300 flex-1 pb-1">Graphical Abstract: Student Lifecycle</h3>
+            </div>
+            
+            <p class="text-stone-700 mb-8 max-w-3xl">
+                The visual framework below captures the pipeline of legal intelligence synthesized by Thammasat University. This visual abstract maps inputs, curricular filters, and professional outputs.
+            </p>
+
+            <!-- Visual Flowchart (Responsive grid & flex layout) -->
+            <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm overflow-x-auto">
+                <div class="min-w-[800px] grid grid-cols-3 gap-8 relative">
+                    
+                    <!-- Flow Column 1: Input -->
+                    <div class="flex flex-col items-center justify-between space-y-4">
+                        <div class="bg-stone-50 border-2 border-stone-300 p-4 rounded-lg w-full text-center relative">
+                            <span class="absolute -top-3 left-4 px-2 bg-white text-xs font-bold text-stone-500 uppercase">Input Stream A</span>
+                            <i class="fa-solid fa-users text-2xl text-stone-600 mb-2"></i>
+                            <h5 class="font-bold text-stone-800">Freshmen Candidates</h5>
+                            <p class="text-xs text-stone-500 mt-1">High school graduates aiming for legal proficiency</p>
+                        </div>
+                        
+                        <!-- Connector Arrow Vector -->
+                        <div class="h-8 flex items-center justify-center">
+                            <i class="fa-solid fa-chevron-down text-stone-400"></i>
+                        </div>
+
+                        <div class="bg-stone-50 border-2 border-stone-300 p-4 rounded-lg w-full text-center relative">
+                            <span class="absolute -top-3 left-4 px-2 bg-white text-xs font-bold text-stone-500 uppercase">Input Stream B</span>
+                            <i class="fa-solid fa-briefcase text-2xl text-stone-600 mb-2"></i>
+                            <h5 class="font-bold text-stone-800">Non-Law Graduates</h5>
+                            <p class="text-xs text-stone-500 mt-1">Professionals from business, STEM, & public sectors</p>
+                        </div>
+
+                        <div class="mt-4 text-center text-xs text-stone-400 font-serif italic">
+                            Rigorous admission (TGAT/A-Level, TU-GET, or specialized selection exams)
+                        </div>
+                    </div>
+
+                    <!-- Flow Column 2: Process (The Core Curriculum) -->
+                    <div class="bg-parchment/30 border-2 border-tuRed rounded-xl p-5 flex flex-col justify-between relative shadow-sm">
+                        <div class="absolute -top-3.5 left-4 px-3 bg-tuRed text-white text-xs font-bold rounded uppercase tracking-wider">TU Law Refinery</div>
+                        
+                        <!-- Core Curriculum Pillars Stack -->
+                        <div class="space-y-3 my-auto">
+                            <!-- Core 1 -->
+                            <div class="bg-white p-3 rounded border border-stone-200 shadow-xs flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-full bg-tuRed/10 text-tuRed flex items-center justify-center text-xs font-bold">I</span>
+                                <div class="text-left">
+                                    <h6 class="font-bold text-xs text-stone-900">General Foundations (30 Cr.)</h6>
+                                    <p class="text-[10px] text-stone-500">Ethics, languages, digital & financial skills</p>
+                                </div>
+                            </div>
+                            <!-- Core 2 -->
+                            <div class="bg-white p-3 rounded border border-stone-200 shadow-xs flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-full bg-tuRed/10 text-tuRed flex items-center justify-center text-xs font-bold">II</span>
+                                <div class="text-left">
+                                    <h6 class="font-bold text-xs text-stone-900">Compulsory Core Law (41 Cr.)</h6>
+                                    <p class="text-[10px] text-stone-500">Constitutional, criminal, civil & public codes</p>
+                                </div>
+                            </div>
+                            <!-- Core 3 -->
+                            <div class="bg-white p-3 rounded border border-stone-200 shadow-xs flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-full bg-tuRed/10 text-tuRed flex items-center justify-center text-xs font-bold">III</span>
+                                <div class="text-left">
+                                    <h6 class="font-bold text-xs text-stone-900">Elective Modules (48 Cr.)</h6>
+                                    <p class="text-[10px] text-stone-500">Cross-border trade, IP, banking, moot courts</p>
+                                </div>
+                            </div>
+                            <!-- Core 4 -->
+                            <div class="bg-white p-3 rounded border border-stone-200 shadow-xs flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-full bg-tuRed/10 text-tuRed flex items-center justify-center text-xs font-bold">IV</span>
+                                <div class="text-left">
+                                    <h6 class="font-bold text-xs text-stone-900">Free Electives (6 Cr.)</h6>
+                                    <p class="text-[10px] text-stone-500">Cross-disciplinary courses across TU</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="border-t border-stone-200 pt-3 text-center">
+                            <span class="text-xs font-bold text-tuRed tracking-widest block">LEARNING ENVIRONMENT</span>
+                            <span class="text-[10px] text-stone-500">Moot courts, law clinics, international internships</span>
+                        </div>
+                    </div>
+
+                    <!-- Flow Column 3: Output -->
+                    <div class="flex flex-col items-center justify-between space-y-4">
+                        <div class="bg-stone-50 border-2 border-tuGold p-4 rounded-lg w-full text-center relative gold-glow">
+                            <span class="absolute -top-3 left-4 px-2 bg-white text-xs font-bold text-tuGold-dark uppercase">Legacy Stream 1</span>
+                            <i class="fa-solid fa-gavel text-2xl text-tuGold-dark mb-2"></i>
+                            <h5 class="font-bold text-stone-800">Judges & Public Officers</h5>
+                            <p class="text-xs text-stone-500 mt-1">Ready for the Thai Bar and judicial examinations</p>
+                        </div>
+                        
+                        <!-- Connector Arrow Vector -->
+                        <div class="h-8 flex items-center justify-center">
+                            <i class="fa-solid fa-chevron-down text-stone-400"></i>
+                        </div>
+
+                        <div class="bg-stone-50 border-2 border-tuGold p-4 rounded-lg w-full text-center relative gold-glow">
+                            <span class="absolute -top-3 left-4 px-2 bg-white text-xs font-bold text-tuGold-dark uppercase">Modern Stream 2</span>
+                            <i class="fa-solid fa-handshake text-2xl text-tuGold-dark mb-2"></i>
+                            <h5 class="font-bold text-stone-800">Corporate Lawyers & Counsels</h5>
+                            <p class="text-xs text-stone-500 mt-1">Cross-border transactions & global legal structures</p>
+                        </div>
+
+                        <div class="mt-4 text-center text-xs text-stone-400 font-serif italic">
+                            Alumni network anchoring ministries, supreme courts, and global law firms
+                        </div>
+                    </div>
+
+                    <!-- Custom connecting vector lines via absolute positions -->
+                    <div class="absolute top-[40px] left-[28%] w-[5%] border-t-2 border-dashed border-stone-300 pointer-events-none"></div>
+                    <div class="absolute bottom-[100px] left-[28%] w-[5%] border-t-2 border-dashed border-stone-300 pointer-events-none"></div>
+                    
+                    <div class="absolute top-[80px] left-[66%] w-[5%] border-t-2 border-dashed border-tuGold/60 pointer-events-none"></div>
+                    <div class="absolute bottom-[120px] left-[66%] w-[5%] border-t-2 border-dashed border-tuGold/60 pointer-events-none"></div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Interactive Credit Breakdown -->
+        <section class="mb-14">
+            <div class="flex items-center gap-3 mb-6">
+                <i class="fa-solid fa-chart-pie text-2xl text-tuRed"></i>
+                <h3 class="text-2xl font-bold tracking-wide uppercase border-b border-stone-300 flex-1 pb-1">Curriculum Composition Tracker</h3>
+            </div>
+            
+            <p class="text-stone-700 mb-8">
+                Graduation requirements are engineered to establish broad-spectrum legal capability. Click on the chart quadrants or interactive tags below to filter the exact composition details of the **International Business Law Track**.
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- SVG Interactive Donut Chart -->
+                <div class="lg:col-span-5 flex flex-col items-center">
+                    <div class="relative w-64 h-64">
+                        <svg class="w-full h-full transform -rotate-90" viewBox="0 0 100 100">
+                            <!-- Compulsory Core Law (41 credits -> 32.8%) -->
+                            <circle cx="50" cy="50" r="40" 
+                                    fill="transparent" 
+                                    stroke="#92000a" 
+                                    stroke-width="12" 
+                                    stroke-dasharray="32.8 100" 
+                                    stroke-dashoffset="0"
+                                    class="cursor-pointer hover:stroke-[#730007] transition-all"
+                                    onclick="highlightCredit('core')"/>
+                            
+                            <!-- Elective Compulsory (48 credits -> 38.4%) -->
+                            <circle cx="50" cy="50" r="40" 
+                                    fill="transparent" 
+                                    stroke="#d4af37" 
+                                    stroke-width="12" 
+                                    stroke-dasharray="38.4 100" 
+                                    stroke-dashoffset="-32.8"
+                                    class="cursor-pointer hover:stroke-[#aa8822] transition-all"
+                                    onclick="highlightCredit('elective')"/>
+
+                            <!-- General Ed (30 credits -> 24.0%) -->
+                            <circle cx="50" cy="50" r="40" 
+                                    fill="transparent" 
+                                    stroke="#1c1917" 
+                                    stroke-width="12" 
+                                    stroke-dasharray="24.0 100" 
+                                    stroke-dashoffset="-71.2"
+                                    class="cursor-pointer hover:stroke-[#000] transition-all"
+                                    onclick="highlightCredit('general')"/>
+
+                            <!-- Free Electives (6 credits -> 4.8%) -->
+                            <circle cx="50" cy="50" r="40" 
+                                    fill="transparent" 
+                                    stroke="#c4b5a4" 
+                                    stroke-width="12" 
+                                    stroke-dasharray="4.8 100" 
+                                    stroke-dashoffset="-95.2"
+                                    class="cursor-pointer hover:stroke-[#a89682] transition-all"
+                                    onclick="highlightCredit('free')"/>
+
+                            <!-- Inner Core Hole -->
+                            <circle cx="50" cy="50" r="32" fill="#fcfbf7" />
+                        </svg>
+                        
+                        <!-- Core Text Display inside Donut -->
+                        <div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none">
+                            <span id="donut-total" class="text-3xl font-bold text-stone-800">125</span>
+                            <span class="text-[10px] uppercase tracking-wider text-stone-500">Total Credits</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 text-center text-xs text-stone-500 italic">
+                        Tip: Click chart slices or labels below to isolate segments
+                    </div>
+                </div>
+
+                <!-- Interactive Legend and Information Panel -->
+                <div class="lg:col-span-7 space-y-3">
+                    <!-- Segment 1 -->
+                    <div id="segment-core" onclick="highlightCredit('core')" class="p-3 rounded-lg border border-stone-200 bg-white cursor-pointer transition-all hover:bg-stone-50">
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="flex items-center gap-2 font-bold text-sm">
+                                <span class="w-3.5 h-3.5 rounded-full bg-tuRed block"></span>
+                                Compulsory Core Law
+                            </span>
+                            <span class="font-serif text-sm font-bold text-tuRed">41 Credits (32.8%)</span>
+                        </div>
+                        <p class="text-xs text-stone-600 pl-5">
+                            Essential structures including Constitutional Law, Civil & Commercial Code, Penal Law, and administrative mechanisms.
+                        </p>
+                    </div>
+
+                    <!-- Segment 2 -->
+                    <div id="segment-elective" onclick="highlightCredit('elective')" class="p-3 rounded-lg border border-stone-200 bg-white cursor-pointer transition-all hover:bg-stone-50">
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="flex items-center gap-2 font-bold text-sm">
+                                <span class="w-3.5 h-3.5 rounded-full bg-tuGold block"></span>
+                                Elective Compulsory Law
+                            </span>
+                            <span class="font-serif text-sm font-bold text-tuGold-dark">48 Credits (38.4%)</span>
+                        </div>
+                        <p class="text-xs text-stone-600 pl-5">
+                            Customizable specialties focusing on corporate transactions, IP law, banking regulations, and comparative global frameworks.
+                        </p>
+                    </div>
+
+                    <!-- Segment 3 -->
+                    <div id="segment-general" onclick="highlightCredit('general')" class="p-3 rounded-lg border border-stone-200 bg-white cursor-pointer transition-all hover:bg-stone-50">
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="flex items-center gap-2 font-bold text-sm">
+                                <span class="w-3.5 h-3.5 rounded-full bg-stone-900 block"></span>
+                                General Education
+                            </span>
+                            <span class="font-serif text-sm font-bold text-stone-900">30 Credits (24.0%)</span>
+                        </div>
+                        <p class="text-xs text-stone-600 pl-5">
+                            Multi-disciplinary foundations targeting digital literacy, communications, geopolitics, and foundational finance.
+                        </p>
+                    </div>
+
+                    <!-- Segment 4 -->
+                    <div id="segment-free" onclick="highlightCredit('free')" class="p-3 rounded-lg border border-stone-200 bg-white cursor-pointer transition-all hover:bg-stone-50">
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="flex items-center gap-2 font-bold text-sm">
+                                <span class="w-3.5 h-3.5 rounded-full bg-stone-300 block"></span>
+                                Free Electives
+                            </span>
+                            <span class="font-serif text-sm font-bold text-stone-500">6 Credits (4.8%)</span>
+                        </div>
+                        <p class="text-xs text-stone-600 pl-5">
+                            Allows students to secure credits via any authorized elective from other Thammasat University faculties.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Selected Segment Inspector -->
+            <div id="segment-inspector" class="mt-6 bg-stone-50 p-4 rounded-lg border border-stone-200 hidden">
+                <div class="flex justify-between items-center border-b border-stone-200 pb-2 mb-3">
+                    <h5 id="inspector-title" class="font-bold text-stone-800 text-base">Segment Inspector</h5>
+                    <button onclick="closeInspector()" class="text-stone-400 hover:text-stone-600 text-sm">
+                        <i class="fa-solid fa-xmark"></i> Clear Focus
+                    </button>
+                </div>
+                <ul id="inspector-list" class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs text-stone-600 list-disc pl-5">
+                    <!-- Dynamic details populated via JS -->
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 4: Interactive Course Matrix -->
+        <section class="mb-8">
+            <div class="flex items-center gap-3 mb-6">
+                <i class="fa-solid fa-book-open text-2xl text-tuRed"></i>
+                <h3 class="text-2xl font-bold tracking-wide uppercase border-b border-stone-300 flex-1 pb-1">Syllabus Highlights & Module Sampler</h3>
+            </div>
+
+            <p class="text-stone-700 mb-6">
+                Filter and inspect high-yield modules that populate the curriculum of the global law degrees. Use the pill filters below to explore each area.
+            </p>
+
+            <!-- Pill Filters -->
+            <div class="flex flex-wrap gap-2 mb-6">
+                <button onclick="filterSyllabus('all')" id="btn-all" class="px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all border border-tuRed bg-tuRed text-white">
+                    Show All
+                </button>
+                <button onclick="filterSyllabus('corp')" id="btn-corp" class="px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all border border-stone-300 bg-white text-stone-700 hover:bg-stone-50">
+                    Corporate & Economic
+                </button>
+                <button onclick="filterSyllabus('comp')" id="btn-comp" class="px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all border border-stone-300 bg-white text-stone-700 hover:bg-stone-50">
+                    Comparative & Global
+                </button>
+                <button onclick="filterSyllabus('found')" id="btn-found" class="px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider transition-all border border-stone-300 bg-white text-stone-700 hover:bg-stone-50">
+                    Foundational Civil
+                </button>
+            </div>
+
+            <!-- Course Grid container -->
+            <div id="course-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Courses injected via script -->
+            </div>
+        </section>
+
+        <!-- Curriculum Disclaimer / Info Footer -->
+        <footer class="border-t border-stone-200 pt-6 mt-12 text-center text-xs text-stone-500">
+            <p class="mb-1">
+                &copy; Faculty of Law, Thammasat University (Portrayed for Educational & Informative analysis).
+            </p>
+            <p>
+                * Curricular credit details focus on the contemporary International Business Law syllabus. Please verify actual semester updates directly with the TU Law Registry.
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- Interactive Scripting -->
+    <script>
+        // Data Structures
+        const pathwaysData = {
+            thai: {
+                title: "Regular LL.B. Program (Thai Track)",
+                crestSub: "National Legal Bedrock",
+                description: "The primary, historic pathway of TU Law focused heavily on national public, administrative, civil, and criminal law codes.",
+                points: [
+                    "<strong>Core Focus:</strong> Deep, structural study of Thailand's four key legal codes (Penal, Civil & Commercial, Civil Procedure, Criminal Procedure).",
+                    "<strong>Campus Footprint:</strong> Primarily based in Rangsit campus for early years, with components also located in Lampang.",
+                    "<strong>Career Destination:</strong> Optimally optimized for students striving to complete the Thai Bar Association exam to qualify as judges, prosecutors, or ministerial state legal advisors.",
+                    "<strong>Duration:</strong> 4 Academic Years (Traditional Semester scheme)."
+                ],
+                tagColor: "bg-stone-100 text-stone-800"
+            },
+            inter: {
+                title: "International LL.B. Program in Business Law",
+                crestSub: "Global Economic Frontier",
+                description: "A state-of-the-art program targeting cross-border trade, corporate transactions, tech law, and intellectual property. Conducted completely in English.",
+                points: [
+                    "<strong>Trimester System:</strong> Composed of three condensed terms per year, enabling completion in only 3.5 years.",
+                    "<strong>Global Readiness:</strong> Heavy emphasis on international trade law, investment systems, antitrust policies, and global commercial practices.",
+                    "<strong>Campus Location:</strong> Historic riverside Tha Prachan campus (Bangkok's prime cultural, judicial, and financial hub).",
+                    "<strong>Target Audience:</strong> Ideal for individuals aiming for major international law firms (MNC legal branches), corporate counsels, and regional non-governmental agencies (ASEAN/UN)."
+                ],
+                tagColor: "bg-tuRed text-white"
+            },
+            grad: {
+                title: "Graduate LL.B. Program (Executive Track)",
+                crestSub: "Interdisciplinary Law Career Pivot",
+                description: "Specially designed for professionals who already hold a bachelor’s degree in science, engineering, business, or the arts but need a complete legal degree.",
+                points: [
+                    "<strong>Flexible Structure:</strong> Evening and weekend scheduling structured to protect ongoing careers and employment.",
+                    "<strong>Strategic Synergy:</strong> Promotes blending previous professional capabilities (e.g., medical expertise, financial certifications, or technical backgrounds) with statutory competence.",
+                    "<strong>Location:</strong> Tha Prachan Campus.",
+                    "<strong>Legal Authority:</strong> Provides identical qualifications to sit for national judicial assessments and professional legal certification exams."
+                ],
+                tagColor: "bg-stone-800 text-white"
+            }
+        };
+
+        const segmentDetails = {
+            core: {
+                title: "Compulsory Core Law Details",
+                items: [
+                    "Introduction to Legal Systems (3 credits)",
+                    "Law of Obligations & Civil Code (4 credits)",
+                    "Constitutional Law & Institutions (4 credits)",
+                    "Penal Law & Statutory Punishments (4 credits)",
+                    "Administrative Systems (4 credits)",
+                    "Civil Procedure & Evidence (4 credits)",
+                    "Criminal Procedure Framework (4 credits)",
+                    "Public International Law (3 credits)"
+                ]
+            },
+            elective: {
+                title: "Elective Compulsory Law Details",
+                items: [
+                    "Intellectual Property Law (4 credits)",
+                    "International Trade & Investment Law (4 credits)",
+                    "Competition & Anti-trust Regulations (3 credits)",
+                    "Banking, Insurance, & Finance Law (4 credits)",
+                    "Law on Business Organizations (4 credits)",
+                    "Taxation and Corporate Restructuring (3 credits)",
+                    "Moot Court & Dispute Arbitration (3 credits)",
+                    "Comparative Common & Civil Systems (3 credits)"
+                ]
+            },
+            general: {
+                title: "General Education Details",
+                items: [
+                    "Thailand, ASEAN and the Global Landscape (3 credits)",
+                    "Digital Skills and Systematic Problem Solving (3 credits)",
+                    "Financial Basics and Personal Investment (3 credits)",
+                    "Legal Communication & Persuasive Writing (3 credits)",
+                    "Critical Thinking & Public Speech (3 credits)",
+                    "Life Skills and Global Ecosystemic Sustainability (3 credits)"
+                ]
+            },
+            free: {
+                title: "Free Elective Details",
+                items: [
+                    "Allows up to 6 credits to be chosen from outside the Law school.",
+                    "Highly recommended routes include Political Science, Economics, and the Business School.",
+                    "Excellent opportunity to align with language tracks (Japanese, Chinese, Spanish) or advanced computer sciences."
+                ]
+            }
+        };
+
+        const coreCoursesList = [
+            {
+                code: "LAWI 201",
+                name: "Law on Business Organizations",
+                type: "corp",
+                desc: "Studies legal definitions of partnerships, limited partnerships, corporations, and joint ventures, detailing structural duties."
+            },
+            {
+                code: "LAWI 305",
+                name: "Intellectual Property Law",
+                type: "corp",
+                desc: "An in-depth look at patents, copyrights, trademarks, and international treaties protecting digital assets."
+            },
+            {
+                code: "LAWI 312",
+                name: "International Trade & Investment",
+                type: "corp",
+                desc: "Investigates customs, shipping terms, WTO guidelines, and bilateral investment protocols within modern trade blocks."
+            },
+            {
+                code: "LAWI 101",
+                name: "Intro to Legal Theory & Systems",
+                type: "found",
+                desc: "Provides critical overview comparing codified legal histories, custom, case precedents, and justice theories."
+            },
+            {
+                code: "LAWI 211",
+                name: "Constitutional & Public Systems",
+                type: "found",
+                desc: "Analyzes systemic divisions of state powers, protection of civic liberties, and sovereign governance methods."
+            },
+            {
+                code: "LAWI 422",
+                name: "Introduction to Common Law",
+                type: "comp",
+                desc: "Introduces techniques of statutory extraction and comparative methods inside Anglo-American legal traditions."
+            },
+            {
+                code: "LAWI 445",
+                name: "Legal Communication & Negotiation",
+                type: "comp",
+                desc: "Practical simulations focusing on mock corporate arbitrations, dispute negotiations, and multi-party deal closures."
+            },
+            {
+                code: "LAWI 333",
+                name: "Competition Law",
+                type: "corp",
+                desc: "Deals with market dominance abuses, horizontal agreements, merger controls, and anti-competitive practices."
+            },
+            {
+                code: "LAWI 250",
+                name: "Principles of Law of Contract",
+                type: "found",
+                desc: "Covers contract formation, performance defects, breach elements, damages calculations, and civil obligations."
+            }
+        ];
+
+        // Functions to drive UI actions
+        function selectPathway(key) {
+            const data = pathwaysData[key];
+            if (!data) return;
+
+            // Highlight chosen card, mute others
+            ['thai', 'inter', 'grad'].forEach(p => {
+                const card = document.getElementById(`card-${p}`);
+                if (p === key) {
+                    card.classList.add('border-tuRed', 'shadow-lg');
+                    card.classList.remove('border-stone-200', 'border-tuRed/40');
+                } else {
+                    card.classList.remove('border-tuRed', 'shadow-lg');
+                    card.classList.add('border-stone-200');
+                }
+            });
+
+            // Populate text
+            const container = document.getElementById('pathway-content');
+            
+            let pointsHtml = "";
+            data.points.forEach(pt => {
+                pointsHtml += `<li class="flex items-start gap-2.5">
+                    <span class="text-tuRed mt-1">&#9670;</span>
+                    <span>${pt}</span>
+                </li>`;
+            });
+
+            container.innerHTML = `
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-3">
+                    <div>
+                        <span class="text-xs uppercase font-extrabold tracking-widest text-tuRed-light">${data.crestSub}</span>
+                        <h4 class="text-2xl font-bold text-stone-900">${data.title}</h4>
+                    </div>
+                </div>
+                <p class="text-stone-700 text-sm md:text-base leading-relaxed mb-4 italic">
+                    "${data.description}"
+                </p>
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm text-stone-800 border-t border-stone-200 pt-4">
+                    ${pointsHtml}
+                </ul>
+            `;
+        }
+
+        function highlightCredit(segmentKey) {
+            // Display inspector block
+            const inspector = document.getElementById('segment-inspector');
+            const title = document.getElementById('inspector-title');
+            const list = document.getElementById('inspector-list');
+            
+            inspector.classList.remove('hidden');
+
+            // Set state highlight styling to legend segments
+            ['core', 'elective', 'general', 'free'].forEach(s => {
+                const segEl = document.getElementById(`segment-${s}`);
+                if (s === segmentKey) {
+                    segEl.classList.add('border-tuRed', 'bg-tuRed/5');
+                } else {
+                    segEl.classList.remove('border-tuRed', 'bg-tuRed/5');
+                }
+            });
+
+            const data = segmentDetails[segmentKey];
+            title.innerText = data.title;
+            
+            let listHtml = "";
+            data.items.forEach(item => {
+                listHtml += `<li class="py-1">${item}</li>`;
+            });
+            list.innerHTML = listHtml;
+
+            // Update center donut value to match the segment's credit sum
+            const totals = { core: 41, elective: 48, general: 30, free: 6 };
+            document.getElementById('donut-total').innerText = totals[segmentKey];
+        }
+
+        function closeInspector() {
+            document.getElementById('segment-inspector').classList.add('hidden');
+            document.getElementById('donut-total').innerText = "125";
+            
+            ['core', 'elective', 'general', 'free'].forEach(s => {
+                document.getElementById(`segment-${s}`).classList.remove('border-tuRed', 'bg-tuRed/5');
+            });
+        }
+
+        function filterSyllabus(type) {
+            // Handle active button state
+            ['all', 'corp', 'comp', 'found'].forEach(b => {
+                const btn = document.getElementById(`btn-${b}`);
+                if (b === type) {
+                    btn.classList.add('bg-tuRed', 'text-white');
+                    btn.classList.remove('bg-white', 'text-stone-700', 'border-stone-300');
+                } else {
+                    btn.classList.remove('bg-tuRed', 'text-white');
+                    btn.classList.add('bg-white', 'text-stone-700', 'border-stone-300');
+                }
+            });
+
+            const grid = document.getElementById('course-grid');
+            let cardsHtml = "";
+
+            coreCoursesList.forEach(course => {
+                if (type === 'all' || course.type === type) {
+                    let typeBadge = "";
+                    if (course.type === 'corp') typeBadge = '<span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-2 py-0.5 rounded">Corporate</span>';
+                    if (course.type === 'comp') typeBadge = '<span class="bg-purple-100 text-purple-800 text-[10px] font-bold px-2 py-0.5 rounded">Comparative</span>';
+                    if (course.type === 'found') typeBadge = '<span class="bg-red-100 text-red-800 text-[10px] font-bold px-2 py-0.5 rounded">Foundation</span>';
+
+                    cardsHtml += `
+                        <div class="bg-white p-4 rounded-lg border border-stone-200 hover:border-tuGold hover:shadow-md transition-all">
+                            <div class="flex justify-between items-start mb-2">
+                                <span class="text-xs font-serif font-bold text-tuRed">${course.code}</span>
+                                ${typeBadge}
+                            </div>
+                            <h5 class="font-bold text-stone-950 text-sm mb-1">${course.name}</h5>
+                            <p class="text-xs text-stone-600 line-clamp-3 leading-relaxed">
+                                ${course.desc}
+                            </p>
+                        </div>
+                    `;
+                }
+            });
+
+            grid.innerHTML = cardsHtml;
+        }
+
+        // Run setup immediately on window load
+        window.onload = function() {
+            // Start default selected pathways & grids
+            selectPathway('inter');
+            filterSyllabus('all');
+        };
+    </script>
+</body>
+</html>
